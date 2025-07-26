@@ -1,4 +1,4 @@
-(scl 70)
+(scl 61)
 
 (for N 100
    (inc 'S (*/ 1 1.0 (apply * (range 1 N)))) )
